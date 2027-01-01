@@ -19,6 +19,6 @@ public final class GameTrigger {
     }
 
     public static GameTrigger tickable() {
-        return new GameTrigger(false);
+        return new GameTrigger(true);
     }
 }
